@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+.git/

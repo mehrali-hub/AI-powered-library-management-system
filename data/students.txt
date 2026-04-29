@@ -1,0 +1,4 @@
+1|Ali_01|12345|Computer Science|1|1,2|0
+2|Sara_02|67890|Software Engineering|2|2|0
+3|mehrali|12345|General|-|-|0
+4|zainkhan|22222|General|-|-|0
